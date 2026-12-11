@@ -1,0 +1,19 @@
+# 将棋ちゃん / Shogi Chan
+
+ファミコン向けに作った将棋ゲームです。CPUとの通常対局と、カフェ・ジャズバー・ホテルを巡る全3局のストーリーモードで遊べます。
+
+Shogi Chan is a homebrew shogi game for the Famicom (NES). Play a single match against the computer or a three-match story set in a café, a jazz bar, and a hotel.
+
+## ダウンロード / Downloads
+
+[GitHub Releases](https://github.com/TJ16th/shogi-chan-nes/releases)
+
+| 配布物 / Package | 内容 / What you need |
+| --- | --- |
+| **日英ROM版 / Japanese and English ROMs** | MMC5・NES 2.0対応エミュレーターで遊べます。 / Bring an emulator that supports MMC5 and NES 2.0. |
+| **Windowsお手軽セット / Windows easy-start** | Windows 10・11（x64）向け。初回起動時に公式MesenCEからMesen 2.2.1を取得します。 / For Windows 10 or 11 (x64). Downloads Mesen 2.2.1 from the official release on first launch. |
+| **Windows USI版 / Windows USI** | 将棋所から対局できます。Mesen 2.2.1・Node.js 24 LTS・将棋所が必要です。 / Play in Shogidokoro. Requires Mesen 2.2.1, Node.js 24 LTS, and Shogidokoro. |
+
+各ZIPに日英の説明と利用条件が入っています。無料で遊べます。実況動画・ライブ配信・収益化も歓迎です。事前連絡は不要ですが、動画や配信のリンクを教えてもらえるとうれしいです。
+
+Each ZIP has Japanese and English instructions and terms of use. The game is free to play. Gameplay videos, livestreams, and monetization are welcome. There’s no need to ask first, but I’d love to see a link if you share your gameplay.
