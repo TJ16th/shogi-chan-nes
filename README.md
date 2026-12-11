@@ -3,9 +3,13 @@
 
 ファミコン向けに作った将棋ゲームです。CPUとの通常対局と、カフェ・ジャズバー・ホテルを巡る全3局のストーリーモードで遊べます。
 
+ファミコンの限られた性能で強い将棋AIを作れたら面白そうだ、と思って作ったゲームです。2026年の世界将棋AI電竜戦に合わせて完成させたものの、公開を忘れていました。AIはそこまで強くなりませんでしたが、せっかく作ったので公開します。
+
 https://github.com/user-attachments/assets/34aadae4-f4b4-4498-9eb5-f5f89a17eb26
 
 Shogi Chan is a homebrew shogi game for the Famicom (NES). Play a single match against the computer or a three-match story set in a café, a jazz bar, and a hotel.
+
+I made this game to see how strong a shogi AI I could build within the limits of the Famicom (NES). I finished it in time for the 2026 World Shogi AI Denryu-sen and then forgot to release it. The AI didn’t turn out particularly strong, but I’d still like to share the game.
 
 https://github.com/user-attachments/assets/64c7146c-2199-47a4-9f95-27cd9ce8701d
 
