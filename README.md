@@ -1,8 +1,11 @@
+
 # 将棋ちゃん / Shogi Chan
 
 ファミコン向けに作った将棋ゲームです。CPUとの通常対局と、カフェ・ジャズバー・ホテルを巡る全3局のストーリーモードで遊べます。
+https://github.com/user-attachments/assets/34aadae4-f4b4-4498-9eb5-f5f89a17eb26
 
 Shogi Chan is a homebrew shogi game for the Famicom (NES). Play a single match against the computer or a three-match story set in a café, a jazz bar, and a hotel.
+https://github.com/user-attachments/assets/64c7146c-2199-47a4-9f95-27cd9ce8701d
 
 ## ダウンロード / Downloads
 
