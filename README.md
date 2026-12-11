@@ -2,9 +2,11 @@
 # 将棋ちゃん / Shogi Chan
 
 ファミコン向けに作った将棋ゲームです。CPUとの通常対局と、カフェ・ジャズバー・ホテルを巡る全3局のストーリーモードで遊べます。
+
 https://github.com/user-attachments/assets/34aadae4-f4b4-4498-9eb5-f5f89a17eb26
 
 Shogi Chan is a homebrew shogi game for the Famicom (NES). Play a single match against the computer or a three-match story set in a café, a jazz bar, and a hotel.
+
 https://github.com/user-attachments/assets/64c7146c-2199-47a4-9f95-27cd9ce8701d
 
 ## ダウンロード / Downloads
@@ -15,7 +17,7 @@ https://github.com/user-attachments/assets/64c7146c-2199-47a4-9f95-27cd9ce8701d
 | --- | --- |
 | **日英ROM版 / Japanese and English ROMs** | MMC5・NES 2.0対応エミュレーターで遊べます。 / Bring an emulator that supports MMC5 and NES 2.0. |
 | **Windowsお手軽セット / Windows easy-start** | Windows 10・11（x64）向け。初回起動時に公式MesenCEからMesen 2.2.1を取得します。 / For Windows 10 or 11 (x64). Downloads Mesen 2.2.1 from the official release on first launch. |
-| **Windows USI版 / Windows USI** | Mesen 2.2.1・Node.js 24 LTS・USI対応の将棋GUIが必要です。将棋所5.7.0で対局確認済みです。 / Requires Mesen 2.2.1, Node.js 24 LTS, and a USI-compatible shogi GUI. Match play was verified in Shogidokoro 5.7.0. |
+| **Windows USI版 / Windows USI** | Mesen 2.2.1・Node.js 24 LTS・USI対応の将棋GUIが必要です。将棋所5.7.0とShogiGUI 0.0.8.8で対局確認済みです。 / Requires Mesen 2.2.1, Node.js 24 LTS, and a USI-compatible shogi GUI. Match play was verified in Shogidokoro 5.7.0 and ShogiGUI 0.0.8.8. |
 
 各ZIPに日英の説明と利用条件が入っています。無料で遊べます。実況動画・ライブ配信・収益化も歓迎です。事前連絡は不要ですが、動画や配信のリンクを教えてもらえるとうれしいです。
 
